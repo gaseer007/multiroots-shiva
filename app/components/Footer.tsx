@@ -1,8 +1,8 @@
 "use client";
 
+import { Container } from "@/app/components/ui/Container";
 import Image from "next/image";
 import Link from "next/link";
-import { Container } from "@/app/components/ui/Container";
 
 const links = [
   { label: "About", href: "#about" },
@@ -10,14 +10,14 @@ const links = [
   { label: "Industries", href: "#industries" },
   { label: "Why Us", href: "#why-us" },
   { label: "Approach", href: "#approach" },
-  { label: "Contact", href: "#contact" }
+  { label: "Contact", href: "#contact" },
 ];
 
 const services = [
   "Digital Marketing",
   "Lead Generation",
   "Tax Planning",
-  "Banking Loans"
+  "Banking Loans",
 ];
 
 export function Footer() {
@@ -27,22 +27,31 @@ export function Footer() {
         <div className="grid gap-10 lg:grid-cols-4">
           <div>
             <Link href="#top" className="inline-flex items-center gap-3">
-              <Image src="/multiroots.jpeg" alt="MultiRoots logo" width={46} height={46} />
+              <Image
+                src="/multiroots.jpeg"
+                alt="MultiRoots logo"
+                width={46}
+                height={46}
+              />
               <div>
-                <div className="text-base font-extrabold text-gray-900">MultiRoots</div>
+                <div className="text-base font-extrabold text-gray-900">
+                  MultiRoots
+                </div>
                 <div className="text-xs text-gray-600">
                   Business Growth &amp; Lead Generation
                 </div>
               </div>
             </Link>
             <p className="mt-4 max-w-sm text-sm/6 text-gray-600">
-              Verified enquiries, transparent execution, and ROI-focused delivery—built
-              for consistent pipeline growth.
+              Verified enquiries, transparent execution, and ROI-focused
+              delivery—built for consistent pipeline growth.
             </p>
           </div>
 
           <div>
-            <div className="text-sm font-extrabold text-gray-900">Quick links</div>
+            <div className="text-sm font-extrabold text-gray-900">
+              Quick links
+            </div>
             <ul className="mt-4 grid gap-2 text-sm text-gray-700">
               {links.map((l) => (
                 <li key={l.href}>
@@ -66,10 +75,13 @@ export function Footer() {
           <div>
             <div className="text-sm font-extrabold text-gray-900">Contact</div>
             <div className="mt-4 grid gap-2 text-sm text-gray-700">
-              <a className="hover:underline" href="tel:+919606632334">
-                96066 32334
+              <a className="hover:underline" href="tel:+919620923664">
+                96209 23664
               </a>
-              <a className="hover:underline" href="mailto:multiroots2025@gmail.com">
+              <a
+                className="hover:underline"
+                href="mailto:multiroots2025@gmail.com"
+              >
                 multiroots2025@gmail.com
               </a>
               <a
@@ -88,7 +100,9 @@ export function Footer() {
         </div>
 
         <div className="mt-10 flex flex-col gap-3 border-t border-black/5 pt-8 text-xs text-gray-500 sm:flex-row sm:items-center sm:justify-between">
-          <div>© {new Date().getFullYear()} MultiRoots. All rights reserved.</div>
+          <div>
+            © {new Date().getFullYear()} MultiRoots. All rights reserved.
+          </div>
           <div className="flex items-center gap-4">
             <a href="#" className="hover:underline">
               Privacy
@@ -102,4 +116,3 @@ export function Footer() {
     </footer>
   );
 }
-

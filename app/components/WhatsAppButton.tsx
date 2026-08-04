@@ -5,7 +5,7 @@ import { MessageCircle } from "lucide-react";
 export function WhatsAppButton() {
   return (
     <a
-      href="https://wa.me/919606632334"
+      href="https://wa.me/+919620923664"
       target="_blank"
       rel="noreferrer"
       aria-label="Chat on WhatsApp"
@@ -16,4 +16,3 @@ export function WhatsAppButton() {
     </a>
   );
 }
-

@@ -244,11 +244,11 @@ export function Contact() {
                         </div>
                         <a
                           className="mt-1 inline-block text-sm text-gray-700 hover:underline"
-                          href="https://wa.me/919606632334"
+                          href="https://wa.me/+919620923664"
                           target="_blank"
                           rel="noreferrer"
                         >
-                          9606632334
+                          +91 9620923664
                         </a>
                       </div>
                     </div>

@@ -86,12 +86,13 @@ export function Footer() {
               </a>
               <a
                 className="hover:underline"
-                href="https://wa.me/919606632334"
+                href="https://wa.me/+919620923664"
                 target="_blank"
                 rel="noreferrer"
               >
-                WhatsApp: 9606632334
+                WhatsApp: +91 9620923664
               </a>
+
               <div className="text-xs text-gray-500">
                 Novel Tech Park, Hosur Rd, Kudlu Gate, Bengaluru 560068
               </div>
